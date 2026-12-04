@@ -1,10 +1,12 @@
-# International Roleplay – Launcher
+# Vanterra Roleplay – Launcher
 
-Offizieller Launcher für **International Roleplay 0.9 Beta** (GTA San Andreas, open.mp-Server).
+Offizieller Launcher für **Vanterra Roleplay 0.9 Beta** (GTA San Andreas, open.mp-Server).
 
-> **International Roleplay ist in der öffentlichen Beta.** Die Registrierung neuer Konten ist während der Beta geschlossen. Probleme bitte im Forum melden.
+> **Neuer Name:** Aus International Roleplay wurde Vanterra Roleplay – gleicher Server, gleiche Konten. Seit Version 1.23.0 heißt auch die Datei `Vanterra-Roleplay-Launcher.exe`. Die Adresse dieses Repositorys bleibt vorerst gleich, damit Update-Hinweise älterer Launcher weiter hierher führen.
 
-**Download:** [Neueste Version (1.21.1)](https://github.com/hanma-hub/international-roleplay-launcher/releases/latest) – **eine einzige Datei** `International-Roleplay-Launcher.exe`
+> **Vanterra Roleplay ist in der öffentlichen Beta.** Die Registrierung neuer Konten ist während der Beta geschlossen. Probleme bitte im Forum melden.
+
+**Download:** [Neueste Version (1.23.0)](https://github.com/hanma-hub/international-roleplay-launcher/releases/latest) – **eine einzige Datei** `Vanterra-Roleplay-Launcher.exe`
 Forum, Support und Benutzerkonto: <https://forum.international-roleplay.net>
 
 ## Voraussetzungen
@@ -13,18 +15,19 @@ Forum, Support und Benutzerkonto: <https://forum.international-roleplay.net>
 - Microsoft Edge WebView2-Laufzeit (für das Launcher-Fenster) – bei Windows 11 vorinstalliert, bei Windows 10 fast immer über Windows-Updates vorhanden. Fehlt sie, öffnet der Launcher den offiziellen Microsoft-Download.
 
 ## Installation und Start
-1. `International-Roleplay-Launcher.exe` von der Release-Seite laden (z. B. in *Downloads* oder auf den Desktop) – **nicht** in den GTA-Ordner. Es gibt nichts zu entpacken.
+1. `Vanterra-Roleplay-Launcher.exe` von der Release-Seite laden (z. B. in *Downloads* oder auf den Desktop) – **nicht** in den GTA-Ordner. Es gibt nichts zu entpacken.
 2. Datei starten und beim ersten Start den GTA-San-Andreas-Ordner wählen (dort liegen `gta_sa.exe` und `samp.exe`).
 3. Spielernamen eintragen (neue Spieler: `Vorname_Nachname`), Sprache wählen, **SPIELEN**. Das Passwort gibst du erst im Spiel ein; der Launcher speichert keine Passwörter.
 
 Das Spiel startet immer aus deinem GTA-Ordner; der Launcher verändert ihn nicht. Er setzt nur – wie der SA-MP-Client selbst – Spielernamen und GTA-Pfad in den SA-MP-Einstellungen von Windows.
-Einstellungen und Protokolle legt der Launcher in `%LOCALAPPDATA%\IRPLauncher` ab (nicht neben der Datei).
+Einstellungen und Protokolle legt der Launcher in `%LOCALAPPDATA%\VanterraLauncher` ab (nicht neben der Datei).
+**Update von 1.21.x (`International-Roleplay-Launcher.exe`):** Die neue Datei einfach starten. Beim ersten Start übernimmt der Launcher Name, Sprache, GTA-Ordner und Update-Stand aus dem bisherigen Ordner `%LOCALAPPDATA%\IRPLauncher` (als Kopie – der alte Ordner bleibt unverändert). Die alte Datei und den alten Ordner kannst du danach löschen, wenn du die ältere Version nicht mehr startest.
 **Update von einer älteren Version (ZIP mit `Launcher.exe`):** Die neue Datei einfach starten. Willst du Name, Sprache und GTA-Ordner übernehmen, lege sie in den bisherigen Launcher-Ordner (neben `launcher.json`). `WebView2Loader.dll` aus älteren Paketen wird nicht mehr benötigt.
 
 ## Datei prüfen
 Jede Release-Seite nennt die SHA-256-Prüfsumme (zusätzlich als `.sha256`-Datei).
 ```powershell
-Get-FileHash .\International-Roleplay-Launcher.exe -Algorithm SHA256
+Get-FileHash .\Vanterra-Roleplay-Launcher.exe -Algorithm SHA256
 ```
 
 ## Verbindungen
@@ -46,10 +49,10 @@ Hinweise auf neue Versionen kommen über eine mit Ed25519 signierte Liste; die P
 - **GTA-Ordner nicht erkannt**: Im Launcher den Ordner mit `gta_sa.exe` auswählen.
 
 ## Zurück zur vorherigen Version
-Die vorherige Version **1.21.0** bleibt als Rückfallversion auf der [Release-Seite](https://github.com/hanma-hub/international-roleplay-launcher/releases) (ebenso die ältere 1.17.3). Empfohlen ist die aktuelle Version.
+Die vorherige Version **1.21.1** (`International-Roleplay-Launcher.exe`) bleibt als Rückfallversion auf der [Release-Seite](https://github.com/hanma-hub/international-roleplay-launcher/releases) (ebenso die älteren 1.21.0 und 1.17.3). Empfohlen ist die aktuelle Version.
 
 ## Sicherheit
 Siehe [SECURITY.md](SECURITY.md). Dieses Repository enthält nur den veröffentlichten Launcher und seine Dokumentation – keinen Servercode, keine Konfigurationen, keine Zugangsdaten.
 
 ---
-*International Roleplay ist ein Fan-Projekt und steht in keiner Verbindung zu Rockstar Games oder Take-Two Interactive.*
+*Vanterra Roleplay ist ein Fan-Projekt und steht in keiner Verbindung zu Rockstar Games oder Take-Two Interactive.*
