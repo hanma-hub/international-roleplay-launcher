@@ -1,6 +1,17 @@
 # Änderungen (Launcher)
 
-> Aktuelle stabile Version: **1.21.1** (seit 08.11.2026). Die vorherige stabile Version **1.21.0** bleibt als Rückfallversion auf der Release-Seite (ebenso die ältere 1.17.3). Die Versionen 1.17.4 bis 1.20.1 wurden nur intern gebaut und geprüft und nie veröffentlicht – ihre Änderungen sind in 1.21.0 enthalten (das Optik-Paket aus 1.18/1.19 ist seit 1.20.0 wieder entfernt).
+> Aktuelle stabile Version: **1.23.0**. Die vorherige stabile Version **1.21.1** bleibt als Rückfallversion auf der Release-Seite (ebenso die älteren 1.21.0 und 1.17.3). Die Versionen 1.17.4 bis 1.20.1 und 1.22.0 wurden nur intern gebaut und geprüft und nie veröffentlicht – ihre Änderungen sind in 1.21.0 bzw. 1.23.0 enthalten (das Optik-Paket aus 1.18/1.19 ist seit 1.20.0 wieder entfernt).
+
+## 1.23.0 – Vanterra Roleplay 0.9 Beta – neuer Name (vollständig)
+- **Neuer Dateiname:** `Vanterra-Roleplay-Launcher.exe` statt `International-Roleplay-Launcher.exe`; Originalname, interner Name und Manifest-Kennung in der Datei ebenso (`VanterraRoleplay.Launcher`).
+- **Neuer Einstellungsordner** `%LOCALAPPDATA%\VanterraLauncher`. Beim ersten Start wird der Inhalt von `%LOCALAPPDATA%\IRPLauncher` einmalig kopiert (Einstellungen, Update-Stand mit Rückspiel-Schutz, Protokolle; nicht der Browser-Zwischenspeicher). Vorhandenes wird nie überschrieben, der alte Ordner bleibt unverändert, sodass eine ältere Version weiter funktioniert.
+- Enthält alle Änderungen von 1.22.0 (nicht veröffentlicht): neuer Name im Fenster, Programmsymbol „VR“, Dateieigenschaften.
+- Unverändert: Design, Start aus dem GTA-Ordner, gleiche Adressen, gleiche Signaturprüfung (Ed25519), dieses Repository.
+
+## 1.22.0 – nicht veröffentlicht (Änderungen in 1.23.0 enthalten) – neuer Name
+- **Neuer Name:** Aus International Roleplay wird Vanterra Roleplay. Fenstertitel, Kopfzeile und Versionsanzeige zeigen den neuen Namen, das Programmsymbol trägt das Kürzel „VR“ (gleiche Gestaltung wie bisher), Dateieigenschaften (Beschreibung, Produktname, Copyright) nennen Vanterra Roleplay.
+- Steht in einer bisherigen `launcher.json` noch der frühere Name, ersetzt der Launcher ihn beim Start (der öffentliche Launcher zeigt immer den eingebauten Namen). Name, Sprache und GTA-Ordner bleiben erhalten.
+- Unverändert: Dateiname `International-Roleplay-Launcher.exe` und dieses Repository (Kennungen für Download-Prüfung und Update-Hinweise), Design, Start aus dem GTA-Ordner, gleiche Adressen, gleiche Signaturprüfung (Ed25519).
 
 ## 1.21.1 – International Roleplay 0.9 Beta – stabile Version (Fehlerbehebung)
 - Status: auf Windows 11 geprüft (Fenster, Selbsttest, Startprüfung, Verbindungstest über den DDoS-Schutz, Windows-Defender-Prüfung ohne Befund).
